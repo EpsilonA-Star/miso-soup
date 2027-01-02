@@ -1,3 +1,3 @@
 MAX_CHARS = 10_000
-WORKING_DIR = "./calculator"
+WORKING_DIR = "./environment"
 MAX_ITERS = 20
